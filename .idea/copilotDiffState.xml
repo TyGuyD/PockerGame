@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CopilotDiffPersistence">
+    <option name="pendingDiffs">
+      <map>
+        <entry key="$PROJECT_DIR$/src/main/java/Card.java">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/src/main/java/Card.java" />
+              <option name="originalContent" value="public class Card {&#10;    public enum Face {&#10;        TWO, THREE, FOUR, FIVE, SIX, SEVEN, EIGHT, NINE, TEN,&#10;        JACK, QUEEN, KING, ACE&#10;    }&#10;&#10;    public enum Suit {&#10;        CLUBS, DIAMONDS, HEARTS, SPADES&#10;    }&#10;&#10;    private final Face face;&#10;    private final Suit suit;&#10;&#10;    public Card(Face face, Suit suit) {&#10;        this.face = face;&#10;        this.suit = suit;&#10;    }&#10;&#10;    public Face getFace() {&#10;        return face;&#10;    }&#10;&#10;    public Suit getSuit() {&#10;        return suit;&#10;    }&#10;}" />
+              <option name="updatedContent" value="/**&#10; * Represents a single playing card with a face value and a suit.&#10; */&#10;public class Card {&#10;&#10;    /**&#10;     * Represents the face value of a playing card.&#10;     */&#10;    public enum Face {&#10;        TWO, THREE, FOUR, FIVE, SIX, SEVEN, EIGHT, NINE, TEN,&#10;        JACK, QUEEN, KING, ACE&#10;    }&#10;&#10;    /**&#10;     * Represents the suit of a playing card.&#10;     */&#10;    public enum Suit {&#10;        CLUBS, DIAMONDS, HEARTS, SPADES&#10;    }&#10;&#10;    private final Face face;&#10;    private final Suit suit;&#10;&#10;    /**&#10;     * Constructs a Card with the specified face and suit.&#10;     *&#10;     * @param face the face value of the card&#10;     * @param suit the suit of the card&#10;     */&#10;    public Card(Face face, Suit suit) {&#10;        this.face = face;&#10;        this.suit = suit;&#10;    }&#10;&#10;    /**&#10;     * Returns the face value of this card.&#10;     *&#10;     * @return the {@link Face} of this card&#10;     */&#10;    public Face getFace() {&#10;        return face;&#10;    }&#10;&#10;    /**&#10;     * Returns the suit of this card.&#10;     *&#10;     * @return the {@link Suit} of this card&#10;     */&#10;    public Suit getSuit() {&#10;        return suit;&#10;    }&#10;}" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/src/main/java/Main.java">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/src/main/java/Main.java" />
+              <option name="originalContent" value="import java.util.ArrayList;&#10;&#10;public class Main {&#10;    public static void main(String[] args) {&#10;        ArrayList&lt;Card&gt; hand = new ArrayList&lt;&gt;();&#10;        hand.add(new Card(Card.Face.KING, Card.Suit.HEARTS));&#10;        hand.add(new Card(Card.Face.KING, Card.Suit.CLUBS));&#10;        hand.add(new Card(Card.Face.KING, Card.Suit.SPADES));&#10;        hand.add(new Card(Card.Face.QUEEN, Card.Suit.DIAMONDS));&#10;        hand.add(new Card(Card.Face.NINE, Card.Suit.HEARTS));&#10;&#10;        Game game = new Game(hand);&#10;&#10;        System.out.println(&quot;Flush: &quot; + game.isFlush());&#10;        System.out.println(&quot;Three of a Kind: &quot; + game.isThreeOfAKind());&#10;        System.out.println(&quot;Four of a Kind: &quot; + game.isFourOfAKind());&#10;        System.out.println(&quot;Full House: &quot; + game.isFullHouse());&#10;        System.out.println(&quot;Hand Rank: &quot; + game.rankHand());&#10;    }&#10;}&#10;" />
+              <option name="updatedContent" value="import java.util.ArrayList;&#10;&#10;/**&#10; * Entry point for the Poker Hand Ranker application.&#10; * Builds a five-card hand and evaluates it using the {@link Game} class.&#10; */&#10;public class Main {&#10;&#10;    /**&#10;     * Main method that constructs a five-card hand, evaluates it,&#10;     * and prints the results of each hand check to the console.&#10;     *&#10;     * @param args command-line arguments (not used)&#10;     */&#10;    public static void main(String[] args) {&#10;        ArrayList&lt;Card&gt; hand = new ArrayList&lt;&gt;();&#10;        hand.add(new Card(Card.Face.KING, Card.Suit.HEARTS));&#10;        hand.add(new Card(Card.Face.KING, Card.Suit.CLUBS));&#10;        hand.add(new Card(Card.Face.KING, Card.Suit.SPADES));&#10;        hand.add(new Card(Card.Face.QUEEN, Card.Suit.DIAMONDS));&#10;        hand.add(new Card(Card.Face.NINE, Card.Suit.HEARTS));&#10;&#10;        Game game = new Game(hand);&#10;&#10;        System.out.println(&quot;Flush: &quot; + game.isFlush());&#10;        System.out.println(&quot;Three of a Kind: &quot; + game.isThreeOfAKind());&#10;        System.out.println(&quot;Four of a Kind: &quot; + game.isFourOfAKind());&#10;        System.out.println(&quot;Full House: &quot; + game.isFullHouse());&#10;        System.out.println(&quot;Hand Rank: &quot; + game.rankHand());&#10;    }&#10;}" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
